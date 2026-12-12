@@ -1,0 +1,1 @@
+{"passed": 7, "failed": 3, "names": 10, "failing": ["tests.test_checkout::test_due_date_is_14_days_after_checkout", "tests.test_overdue::test_overdue_ignores_returned_loans", "tests.test_store::test_round_trip_keeps_returned_date"], "tolerated_steps": []}

@@ -1,0 +1,12 @@
+{"ts": 1797069580.9824126, "kind": "start"}
+{"ts": 1797069581.0687969, "kind": "scan", "stack": ["python"], "test_cmd": "~\\AppData\\Local\\Programs\\Python\\Python314\\python.exe -m pytest -q", "repo_files": 13, "instruction_files": 1}
+{"ts": 1797069584.2373703, "kind": "baseline", "passed": 7, "failed": 3, "by_name": true}
+{"ts": 1797069584.2888412, "kind": "llm", "role": "manager", "prompt_tokens": 10, "completion_tokens": 10, "seconds": 0.0}
+{"ts": 1797069584.3128197, "kind": "plan", "change": false, "tasks": 1}
+{"ts": 1797069584.388352, "kind": "engine", "role": "builder", "task": "T1", "attempt": 1, "rc": 0, "seconds": 0.0, "prompt_chars": 8279}
+{"ts": 1797069584.4358354, "kind": "engine", "role": "qa", "task": "T1", "attempt": 1, "rc": 0, "seconds": 0.0, "prompt_chars": 7340}
+{"ts": 1797069584.4675333, "kind": "engine", "role": "qa_hidden", "task": "T1", "attempt": 1, "rc": 0, "seconds": 0.0, "prompt_chars": 7656}
+{"ts": 1797069587.149287, "kind": "hidden", "task": "T1", "ran": false, "ok": true, "passed": 0, "failed": 0, "names": []}
+{"ts": 1797069587.1498036, "kind": "gate", "task": "T1", "attempt": 1, "ok": true, "passed": 8, "failed": 3, "reasons": []}
+{"ts": 1797069587.2779229, "kind": "llm", "role": "reviewer", "prompt_tokens": 10, "completion_tokens": 10, "seconds": 0.0}
+{"ts": 1797069587.278652, "kind": "review", "task": "T1", "verdict": "approve", "issues": 0}
