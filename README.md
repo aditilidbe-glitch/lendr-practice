@@ -12,3 +12,9 @@ python -m lendr.cli --db lendr.json overdue
 Run the tests: `python -m pytest -q`
 
 Status: checkout, return, overdue list and JSON storage work. Fines and reservations are on the roadmap.
+
+<!-- factory:start -->
+## Built by the software factory
+
+See [FACTORY.md](FACTORY.md) for how this change was planned, built and checked, and [factory-logs/](factory-logs/) for every prompt, handoff and decision.
+<!-- factory:end -->
